@@ -127,15 +127,16 @@ Henry Schafer [2] 提供了一些科学家临终时的例子：
 References
 
 [1] *The Miller-Urey Experiment*, J. Peet
- http://www.truthinscience.org.uk/site/content/view/51/65/
+
+http://www.truthinscience.org.uk/site/content/view/51/65/
 
 [2] *Faith of the Fatherless: The Psychology of Atheism*, Paul Vick, Spence Publishing
 
-[3] *Scientists and Their Gods*, Henry Schaefer.  For 18 years Dr. Schaefer was a faculty member at the University of California at Berkeley, where he remains Professor of Chemistry, Emeritus.
- http://www.leaderu.com/offices/schaefer/docs/scientists.html
+[3] *Scientists and Their Gods*, Henry Schaefer. For 18 years Dr. Schaefer was a faculty member at the University of California at Berkeley, where he remains Professor of Chemistry, Emeritus.
 
-[4] *James Clerk Maxwell and the Christian Proposition*, Ian Hutchinson, MIT IAP Seminar: The Faith of Great Scientists, Jan 1998, 2006
- http://silas.psfc.mit.edu/maxwell.  Hutchinson is a professor of Plasma Physics at MIT.
+http://www.leaderu.com/offices/schaefer/docs/scientists.html
+
+[4] *James Clerk Maxwell and the Christian Proposition*, Ian Hutchinson, MIT IAP Seminar: The Faith of Great Scientists, Jan 1998, 2006 http://silas.psfc.mit.edu/maxwell. Hutchinson is a professor of Plasma Physics at MIT.
 
 [5] *Journey to the Cross*, Helen Haidle, Zonderkidz (I got this from my 7 year old!)
 
